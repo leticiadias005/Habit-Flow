@@ -1,0 +1,4 @@
+<resources>
+    <!-- Tema base da janela. Toda a interface visivel e desenhada em Compose. -->
+    <style name="Theme.HabitFlow" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "Beber água",
+    "category": "health",
+    "description": "Beber pelo menos 2 litros de água ao longo do dia.",
+    "weeklyGoal": 7,
+    "reminderTime": "09:00"
+  },
+  {
+    "id": 2,
+    "name": "Ler 20 minutos",
+    "category": "learning",
+    "description": "Ler um livro por 20 minutos, sem celular por perto.",
+    "weeklyGoal": 5,
+    "reminderTime": "21:30"
+  },
+  {
+    "id": 3,
+    "name": "Meditar",
+    "category": "mind",
+    "description": "Respiração guiada para começar o dia com calma.",
+    "weeklyGoal": 4,
+    "reminderTime": "07:00"
+  },
+  {
+    "id": 4,
+    "name": "Caminhar",
+    "category": "fitness",
+    "description": null,
+    "weeklyGoal": 3,
+    "reminderTime": null
+  },
+  {
+    "id": 5,
+    "name": "Escrever no diário",
+    "category": "mind",
+    "description": "Anotar três coisas boas que aconteceram no dia.",
+    "reminderTime": "22:00"
+  },
+  {
+    "id": 6,
+    "name": "Organizar a mesa",
+    "category": "unknown-category"
+  }
+]
