@@ -34,7 +34,7 @@ lidos/gravados com **`kotlinx.serialization`**.
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/leticiadias005/HabitFlow.git
+   git clone https://github.com/leticiadias005/Habit-Flow.git
    ```
 2. No Android Studio, use **File → Open** e selecione a pasta do projeto. O Android
    Studio cria sozinho o `local.properties` (caminho do SDK); ele **não** é
