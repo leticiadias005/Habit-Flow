@@ -2,6 +2,7 @@ package com.example.habitflow.navigation
 
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -23,12 +24,16 @@ fun HabitFlowApp() {
 
     NavDisplay(
         backStack = backStack,
-        onBack = { backStack.removeLastOrNull() },
+        onBack = {
+            if (backStack.size > 1) {
+                backStack.removeLastOrNull()
+            }
+        },
         entryProvider = entryProvider {
             entry<Welcome> {
                 WelcomeScreen(
                     onStart = {
-                        // Troca a tela inicial pela lista: "voltar" na lista fecha o app.
+                        // Troca a tela inicial pela lista: evita voltar para a tela de boas-vindas.
                         backStack.clear()
                         backStack.add(HabitList)
                     },
@@ -53,7 +58,11 @@ fun HabitFlowApp() {
                     habitId = key.habitId,
                     uiState = uiState,
                     snackbarHostState = snackbarHostState,
-                    onBack = { backStack.removeLastOrNull() },
+                    onBack = {
+                        if (backStack.size > 1) {
+                            backStack.removeLastOrNull()
+                        }
+                    },
                     onRetry = viewModel::loadHabits,
                     onToggle = viewModel::onHabitCheckedChange,
                 )
